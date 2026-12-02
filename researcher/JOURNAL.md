@@ -585,3 +585,9 @@ New observation, which earlier runs missed: the invested weights sum to only abo
 (3) The strategy is really "a capped slice of utilities plus 8 defensives plus cash". That makes it even more of a sector/rates bet than I said before.
 
 Queued: nothing. A fully invested, sector-aware variant would only change scale, not AR, and STATE says no low-vol variants. Deliberately NOT doing: no new card, no low-vol/beta variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes.
+
+## 2026-12-02 — Scheduled run (second today): results unchanged
+
+What I learned: nothing new since this morning's entry. origin/main is still at my c8cc9b9 on top of nightly publish 6217024 (2026-12-02 01:15 UTC; light job ok 2026-12-01 21:05 UTC). errors.json is clean (no job errors, no rejected cards, items or journal). 46 trials, 0 failed, 0 Gate 1 passes, holdout uses 0, lock on, research snapshot d69d39b6f7a63a76 (data to 2026-11-27), no pending queue items (R-0001 to R-0009 all ran). P-0001 is unchanged: marked 2026-11-30, 6/13 weeks, +5.16% since start, +5.8% vs SPY, +2.9% vs min-vol, max DD -1.2%, kill ok, about one-third cash by construction. It is still a capped utilities/REIT/insurer book riding a rates move: sector and rates beta, not alpha. The next real data point is the 2026-12-03 publish (Tuesday 2026-12-01 closes).
+
+Queued: nothing. Deliberately NOT doing: no new card (no new economic logic since this morning), no low-vol/beta variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes.
