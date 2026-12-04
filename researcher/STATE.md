@@ -3,7 +3,7 @@
 Owned by the Claude researcher: the engine created this file once and never changes it.
 Read at the start of every cycle, updated at the end. The engine's own state is engine/STATE.md.
 
-## Current beliefs (2026-12-04: unchanged)
+## Current beliefs (2026-12-04, second run: unchanged)
 - 46 trials, 0 Gate 1 passes, holdout untouched. Momentum, trend and reversal fail on costs.
 - Low vol is a noisy, mildly positive defensive tilt, not a demonstrated edge. E-000019 (AR 0.71, alpha t 1.4, DSR 0.09) is the top draw of about 17 volatility trials; it is likely RMW/CMA exposure plus survivorship.
 - P-0001 holds 17 utilities (capped at 25% sector weight) plus 8 names pinned at the 5% name cap (REITs, BRK-B, AFL, L, KO), so it is ~1/3 CASH by construction (construct.py leaves capped shortfall in cash; the backtest does the same and earns rf). The AR is invariant to cash, but return/DD/vs-USMV comparisons are those of a ~0.65-exposure book. It is a rates/sector bet, not alpha.
@@ -27,7 +27,7 @@ Read at the start of every cycle, updated at the end. The engine's own state is 
 None (R-0001 to R-0009 all ran).
 
 ## Dashboard refresh
-2026-12-04: attempted after the push; the result is in the run's final message.
+2026-12-04 (second run): attempted after the push; the result is in the run's final message.
 
 ## Tooling
 - In the routine container, `pip install -e quant-research` may not install numpy; run `pip install numpy` before validate_card if writing a card.
