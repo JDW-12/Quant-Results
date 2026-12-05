@@ -160,10 +160,10 @@
   ],
   "last_nightly_job": {
     "job": "nightly",
-    "local_date": "2026-12-04",
+    "local_date": "2026-12-05",
     "steps": [
       {
-        "message": "memory ok: 7.92 GB headroom",
+        "message": "memory ok: 7.64 GB headroom",
         "name": "guard",
         "status": "ok"
       },
@@ -173,12 +173,12 @@
         "status": "ok"
       },
       {
-        "message": "live store refreshed: 505/505 tickers, last date 2026-12-03 | P-0001: +1 marks",
+        "message": "live store refreshed: 505/505 tickers, last date 2026-12-04 | P-0001: +1 marks",
         "name": "daily_refresh",
         "status": "ok"
       },
       {
-        "message": "not due: current snapshot is 5.0 days old (< 7)",
+        "message": "not due: current snapshot is 6.0 days old (< 7)",
         "name": "research_refresh",
         "status": "skipped"
       },
