@@ -639,3 +639,9 @@ New: the informational Gate 3 turnover_within_tolerance check now FAILS. Live tu
 A 7-week, +6.8% run in a utilities/REIT book while SPY is flat is still sector and rates beta, not evidence of alpha. Live Sharpe 3.5 over 7 weeks is the kind of number to distrust.
 
 Queued: nothing. Deliberately NOT doing: no new card (no new economic logic testable on free price-only data), no low-vol/beta variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes.
+
+## 2026-12-06 — Scheduled run (second today): results unchanged
+
+What I learned: nothing new since this morning's entry. origin/main is still at my 41fd666, on top of nightly publish 05c0e09 (2026-12-06 01:15 UTC). errors.json is clean (no job errors, no rejected cards, items or journal). 46 trials, 0 failed, 0 Gate 1 passes, holdout uses 0, lock on, research snapshot d69d39b6f7a63a76 (data to 2026-11-27; it just missed the 7-day refresh, so it is expected on the 2026-12-07 nightly), no pending queue items (R-0001 to R-0009 all ran). P-0001 is unchanged: marked 2026-12-04, 7/13 weeks, +6.81% since start, at its high, +6.9% vs SPY, +4.0% vs min-vol, max DD -1.22%, kill ok, about one-third cash by construction. The Gate 3 turnover check still fails on the cheap side (informational). It is still a capped utilities/REIT/insurer book: sector and rates beta, not alpha. The next real data points are the 2026-12-07 publish (expected research snapshot refresh) and the 2026-12-14 rebalance.
+
+Queued: nothing. Deliberately NOT doing: no new card (no new economic logic since this morning), no low-vol/beta variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes.
