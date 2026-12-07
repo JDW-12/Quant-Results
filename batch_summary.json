@@ -13,11 +13,22 @@
     "total_trials": 46
   },
   "data": {
-    "current_snapshot": "d69d39b6f7a63a76",
+    "current_snapshot": "275f7ffe2cd35974",
     "snapshots": [
       {
-        "created_at": "2026-11-29T01:17:25.748223+00:00",
+        "created_at": "2026-12-07T01:17:38.621295+00:00",
         "current": true,
+        "data_version": "275f7ffe2cd35974",
+        "last_date": "2026-12-04 00:00:00",
+        "provider": "yfinance",
+        "size_bytes": 110104459,
+        "survivorship_free": false,
+        "unique_bytes": 109552952,
+        "universe_mode": "pit_sp500"
+      },
+      {
+        "created_at": "2026-11-29T01:17:25.748223+00:00",
+        "current": false,
         "data_version": "d69d39b6f7a63a76",
         "last_date": "2026-11-27 00:00:00",
         "provider": "yfinance",
@@ -35,17 +46,6 @@
         "size_bytes": 110187880,
         "survivorship_free": false,
         "unique_bytes": 109636373,
-        "universe_mode": "pit_sp500"
-      },
-      {
-        "created_at": "2026-11-13T01:17:28.505882+00:00",
-        "current": false,
-        "data_version": "dd19e9486ea87ba2",
-        "last_date": "2026-11-12 00:00:00",
-        "provider": "yfinance",
-        "size_bytes": 110075579,
-        "survivorship_free": false,
-        "unique_bytes": 109524072,
         "universe_mode": "pit_sp500"
       },
       {
@@ -160,10 +160,10 @@
   ],
   "last_nightly_job": {
     "job": "nightly",
-    "local_date": "2026-12-06",
+    "local_date": "2026-12-07",
     "steps": [
       {
-        "message": "memory ok: 8.01 GB headroom",
+        "message": "memory ok: 7.81 GB headroom",
         "name": "guard",
         "status": "ok"
       },
@@ -173,14 +173,19 @@
         "status": "ok"
       },
       {
-        "message": "live store refreshed: 505/505 tickers, last date 2026-12-04 | P-0001: +1 marks",
+        "message": "live store refreshed: 505/505 tickers, last date 2026-12-04 | P-0001: +0 marks",
         "name": "daily_refresh",
         "status": "ok"
       },
       {
-        "message": "not due: current snapshot is 7.0 days old (< 7)",
+        "message": "store rebuilt (universe_mode pit_sp500); current snapshot 275f7ffe2cd35974",
         "name": "research_refresh",
-        "status": "skipped"
+        "status": "ok"
+      },
+      {
+        "message": "deleted 1 unreferenced snapshot(s), kept 4",
+        "name": "prune_snapshots",
+        "status": "ok"
       },
       {
         "message": "locked (survivorship-biased data)",
@@ -380,7 +385,7 @@
   },
   "lock": {
     "autonomous_batches": "locked",
-    "message": "AUTONOMY LOCK: refusing --autonomous. The data provider (yfinance; /home/ubuntu/quant-research/data/snapshots/d69d39b6f7a63a76/MANIFEST.json) is not survivorship free, so unattended research would mine survivorship bias. The lock lifts automatically when the store is rebuilt from a survivorship-free provider (MANIFEST.json survivorship_free: true). Until then run small manual batches with --allow-biased-data (at most 20 experiments, tagged provisional).",
+    "message": "AUTONOMY LOCK: refusing --autonomous. The data provider (yfinance; /home/ubuntu/quant-research/data/snapshots/275f7ffe2cd35974/MANIFEST.json) is not survivorship free, so unattended research would mine survivorship bias. The lock lifts automatically when the store is rebuilt from a survivorship-free provider (MANIFEST.json survivorship_free: true). Until then run small manual batches with --allow-biased-data (at most 20 experiments, tagged provisional).",
     "provenance": {
       "provider": "yfinance",
       "survivorship_free": false,
