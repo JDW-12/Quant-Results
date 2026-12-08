@@ -3,32 +3,32 @@
 Owned by the Claude researcher: the engine created this file once and never changes it.
 Read at the start of every cycle, updated at the end. The engine's own state is engine/STATE.md.
 
-## Current beliefs (2026-12-07)
+## Current beliefs (2026-12-08)
 - 46 trials, 0 Gate 1 passes, holdout untouched. Momentum, trend and reversal fail on costs.
 - Low vol is a noisy, mildly positive defensive tilt, not a demonstrated edge. E-000019 (AR 0.71, alpha t 1.4, DSR 0.09) is the top draw of about 17 volatility trials; it is likely RMW/CMA exposure plus survivorship.
-- P-0001 holds 17 utilities (capped at 25% sector weight) plus 8 names pinned at the 5% name cap (REITs, BRK-B, AFL, L, KO), so it is ~1/3 CASH by construction (construct.py leaves capped shortfall in cash; the backtest does the same and earns rf). The AR is invariant to cash, but return/DD/vs-USMV comparisons are those of a ~0.65-exposure book. It is a rates/sector bet, not alpha.
-- Gate 3 (informational): turnover check now FAILS on the cheap side (live 1.35x/yr vs backtest 3.06x, deviation 0.56 > 0.5); costs pass (0.42). Based on 2 rebalances: noise, not a bug.
-- Research snapshot refreshed 2026-12-07: 275f7ffe2cd35974 (data to 2026-12-04). No trials re-ran, so metrics are unchanged. Next refresh due around 2026-12-14. Live store 505 tickers to 2026-12-04.
+- P-0001 is ~1/3 cash by construction (capped utilities/REITs/insurers): a rates/sector bet, not alpha. Its own marks look valid (they move daily).
+- BUG (found 2026-12-08): the P-0001 SPY and USMV benchmark children are frozen in USD. SPY equity_usd was 13,211.92 from 10-26 to 11-18, then 12,952.64 from 11-19 to 12-07; USMV did the same. Only FX moves them. So vs_spy and vs_minvol (and Gate 3's vs-benchmark checks) are meaningless. Likely cause: `_advance_benchmark` uses complete_days(md, 0.0, ...), so it marks the incomplete newest day (NaN close, ratio 1.0) and never revisits it. Owner notified; it is an engine fix (read-only to me).
+- Gate 3 (informational): turnover check fails on the cheap side (1.35x vs 3.06x/yr) on 2 rebalances: noise.
+- Research snapshot 275f7ffe2cd35974 (data to 2026-12-04); next refresh about 2026-12-14.
 
 ## Open questions
 - Is there any testable idea outside price-only signals? Quality and value need PIT fundamentals, which are not available free.
-- Does P-0001 track sensibly against SPY and min-vol after 13 weeks?
-- Why does the kill-rule event (2026-11-20) record paper_max_dd -1.54% while paper.json max_dd is -1.22%? Probably a different basis; raise only if it grows.
+- After the benchmark fix, how does P-0001 actually compare with SPY and USMV?
+- The kill-rule event of 2026-11-20 records paper_max_dd -1.54% vs paper.json -1.22%: probably a different basis; raise only if it grows.
 
 ## Next cycle
-- P-0001 (marked 2026-12-04; no new marks at the weekend 2026-12-07 publish; next marks expected 2026-12-08): 7/13 weeks, +6.81% since start (new high), +6.9% vs SPY, +4.0% vs min-vol, max DD -1.22%, kill ok. Judge nothing before 13 weeks. Gate 3 turnover check fails on the cheap side (0.56); re-check after the 12-14 rebalance.
-- Watch whether invested weight stays ~0.65; check if the next rebalance changes the sector mix. Owner may want to know the book is 1/3 cash (informational, not a bug).
-- P-0001 marks lag benchmark marks by 1-2 publishes; only flag if a mark is more than 3 publishes behind.
-- Next rebalance: signal about 2026-12-11, fill Mon 2026-12-14. Check turnover stays near 3x/yr once 2-3 rebalances exist.
+- Check whether benchmark equity_usd still repeats exactly (python over paper_dump.jsonl, marks for P-0001:spy). If the engine is fixed and they are re-marked, journal the corrected vs-SPY / vs-USMV numbers. Do not quote vs_spy/vs_minvol until then.
+- Re-notify only if the bug is still there after about a week (around 2026-12-15) or if it gets worse; do not ping every run.
+- P-0001: 7/13 weeks, +6.81% to 2026-12-04, max DD -1.22%, kill ok. Next rebalance signal about 2026-12-11, fill Mon 2026-12-14; re-check Gate 3 turnover after it.
+- The P-0001 "lag" behind the benchmarks is explained by the bug above (the strategy waits for complete days); it is not a separate problem.
 - If a nightly publish is skipped (normally ~01:15 UTC), notify the owner.
 - Propose a card only when there is new economic logic. Do not add low-vol variants.
-- Queue items only run when the owner starts a manual batch (max 20, provisional).
 
 ## Pending queue ids
 None (R-0001 to R-0009 all ran).
 
 ## Dashboard refresh
-2026-12-07 (second run): attempted after the push; the result is in this run's final message.
+2026-12-08: attempted after the push; the result is in this run's final message.
 
 ## Tooling
 - In the routine container, `pip install -e quant-research` may not install numpy; run `pip install numpy` before validate_card if writing a card.
