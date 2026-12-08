@@ -669,3 +669,9 @@ Likely mechanism (from reading quant-research, not verified on the VPS): `_advan
 Consequences: Gate 3's informational vs-benchmark checks and the dashboard's "vs SPY / vs min-vol" for P-0001 cannot be trusted. Nothing about the backtests or the registry is affected. This is an engine bug, and fixing it is the owner's job: the engine repo is read-only to me. The owner should rebuild the benchmark marks (e.g. require a non-NaN close on benchmark days, then re-mark both children from the 2026-10-19 start).
 
 Queued: nothing. Deliberately NOT doing: no new card (no new economic logic testable on free price-only data), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, and no estimate of the "true" SPY return, because I have no live prices here and will not invent them.
+
+## 2026-12-08 — Scheduled run (second today): results unchanged, benchmark bug still open
+
+What I learned: nothing new since this morning's entry. origin/main is still at my bb53bf2, on top of nightly publish dc11019 (2026-12-08 01:15 UTC). errors.json is clean (no job errors, no rejected cards, items or journal). 46 trials, 0 failed, 0 Gate 1 passes, holdout uses 0, lock on, research snapshot 275f7ffe2cd35974 (data to 2026-12-04), no pending queue items (R-0001 to R-0009 all ran). P-0001 is unchanged (marked to 2026-12-04, 7/13 weeks, +6.81%, kill ok). Its vs-SPY and vs-min-vol figures stay untrustworthy because the benchmark children are frozen (this morning's finding). No publish has happened since, so there is nothing to re-check yet. The owner was notified this morning, so I am not pinging again.
+
+Queued: nothing. Deliberately NOT doing: no new card (no new economic logic since this morning), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no re-notification about the benchmark bug before ~2026-12-15 unless it gets worse.
