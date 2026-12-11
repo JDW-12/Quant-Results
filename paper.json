@@ -26,12 +26,12 @@
   "capital_gbp": 10000.0,
   "currency": "GBP",
   "free_data": true,
-  "generated_at": "2026-12-10T01:15:45.775020+00:00",
+  "generated_at": "2026-12-11T01:15:41.684419+00:00",
   "live_data": {
     "failures": {},
-    "last_date": "2026-12-09",
+    "last_date": "2026-12-10",
     "n_tickers": 505,
-    "refreshed_at": "2026-12-10T01:15:12+00:00"
+    "refreshed_at": "2026-12-11T01:15:11+00:00"
   },
   "note": "Paper portfolios start with a notional GBP 10,000 on their start date and are filled at the next open after each Friday-close signal with full costs (fees, spread, FX per trade, 15% US dividend withholding; ETF TERs are already inside the NAV-based prices). Simulated only: no broker connection exists. Watch portfolios (e.g. provisional experiments) are tracking only: their Gate 3 / kill-rule results are informational and never change a registry stage.",
   "portfolios": [
@@ -39,33 +39,33 @@
       "backtest_max_dd": -0.20588589626556686,
       "benchmarks": [
         {
-          "excess_return": 0.06538193408812454,
+          "excess_return": 0.063687351666042,
           "id": "spy",
           "label": "SPY (S&P 500, USD)",
           "max_dd": -0.021279251509527808,
-          "return_since_start": -0.00490073820127912,
+          "return_since_start": -0.007491230475060173,
           "ticker": "SPY",
-          "value_gbp": 9950.992617987209
+          "value_gbp": 9925.087695249398
         },
         {
-          "excess_return": 0.036082781148053966,
+          "excess_return": 0.0344644717494107,
           "id": "minvol",
           "label": "USMV (MSCI USA Min Vol, factor proxy; NOT buyable by UK retail: no KID/PRIIPs)",
           "max_dd": -0.012672879743661936,
-          "return_since_start": 0.024398414738791452,
+          "return_since_start": 0.021731649441571133,
           "ticker": "USMV",
-          "value_gbp": 10243.984147387915
+          "value_gbp": 10217.31649441571
         }
       ],
       "capital_gbp": 10000.0,
       "costs_gbp": {
-        "fees": 1.7148655185799149,
-        "fx": 12.86149138934936,
-        "spread": 4.754498523010872,
+        "fees": 1.7124803428141904,
+        "fx": 12.843602571106427,
+        "spread": 4.747885576087402,
         "ter": 0.0,
-        "withholding": 4.9198464697209685
+        "withholding": 4.9130035432969885
       },
-      "current_dd": -0.007162569638251126,
+      "current_dd": -0.011174316915289473,
       "drawdown_limit": -0.3088288443983503,
       "equity": {
         "benchmarks": {
@@ -106,7 +106,8 @@
             10243.317143220802,
             10283.986222937097,
             10268.651926494467,
-            10258.25216677586
+            10258.25216677586,
+            10243.984147387915
           ],
           "spy": [
             10000.0,
@@ -145,7 +146,8 @@
             9950.344691023669,
             9989.850581135808,
             9974.954865903612,
-            9964.85255310229
+            9964.85255310229,
+            9950.992617987209
           ]
         },
         "dates": [
@@ -185,7 +187,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "strategy": [
           10000.0,
@@ -224,7 +227,8 @@
           10597.357578795496,
           10681.31764029535,
           10639.905316720475,
-          10604.811958868455
+          10604.811958868455,
+          10561.961211909818
         ]
       },
       "events": [
@@ -371,7 +375,7 @@
       },
       "kind": "watch",
       "label": "Low vol 252d, 25 names, 4-weekly (watch, provisional)",
-      "last_mark_date": "2026-12-08",
+      "last_mark_date": "2026-12-09",
       "live_vs_backtest": {
         "backtest": {
           "ann_return": 0.11452160257836352,
@@ -379,9 +383,9 @@
           "sharpe": 0.9686414497236084
         },
         "live": {
-          "ann_return": 0.3863862408203427,
-          "ann_vol": 0.09836206461377503,
-          "sharpe": 2.953856511189691
+          "ann_return": 0.34854515668489094,
+          "ann_vol": 0.09751386487002588,
+          "sharpe": 2.6941990983478665
         }
       },
       "max_dd": -0.012197559075967868,
@@ -389,128 +393,128 @@
       "positions": [
         {
           "ticker": "BRK-B",
-          "value_gbp": 555.38603525077,
-          "weight": 0.052371134670268146
+          "value_gbp": 548.9653081307385,
+          "weight": 0.05197569817920913
         },
         {
           "ticker": "O",
-          "value_gbp": 539.0587541444575,
-          "weight": 0.05083152405108517
+          "value_gbp": 538.6723493197738,
+          "weight": 0.051001167161299474
         },
         {
           "ticker": "AFL",
-          "value_gbp": 537.8673604541385,
-          "weight": 0.05071917941971029
+          "value_gbp": 535.0568630467719,
+          "weight": 0.05065885514173581
         },
         {
           "ticker": "KIM",
-          "value_gbp": 532.4565969060228,
-          "weight": 0.05020896164601456
+          "value_gbp": 528.7725199193071,
+          "weight": 0.05006385739450129
         },
         {
           "ticker": "FRT",
-          "value_gbp": 528.5729192892085,
-          "weight": 0.04984274321311094
+          "value_gbp": 526.943041028693,
+          "weight": 0.04989064345687091
         },
         {
           "ticker": "REG",
-          "value_gbp": 528.0402577624412,
-          "weight": 0.04979251492723155
+          "value_gbp": 526.6763480127673,
+          "weight": 0.0498653931259357
         },
         {
           "ticker": "KO",
-          "value_gbp": 523.1863882643588,
-          "weight": 0.04933481048919828
+          "value_gbp": 517.2367959927778,
+          "weight": 0.048971662138801865
         },
         {
           "ticker": "L",
-          "value_gbp": 508.38895505910585,
-          "weight": 0.04793945965576098
+          "value_gbp": 506.65997383806507,
+          "weight": 0.04797025511386541
         },
         {
           "ticker": "WEC",
-          "value_gbp": 175.794736119683,
-          "weight": 0.01657688385249223
+          "value_gbp": 174.7363932519467,
+          "weight": 0.01654393438359833
         },
         {
           "ticker": "DUK",
-          "value_gbp": 173.52939628815608,
-          "weight": 0.016363269519648498
+          "value_gbp": 172.10776453389133,
+          "weight": 0.01629505743117293
         },
         {
           "ticker": "ED",
-          "value_gbp": 172.27692725864358,
-          "weight": 0.01624516567826307
+          "value_gbp": 170.51701746093053,
+          "weight": 0.01614444647540015
         },
         {
           "ticker": "LNT",
-          "value_gbp": 170.63483730366036,
-          "weight": 0.01609032182423226
-        },
-        {
-          "ticker": "AEE",
-          "value_gbp": 170.05230182259112,
-          "weight": 0.016035390583270265
+          "value_gbp": 170.4445221347242,
+          "weight": 0.01613758266244422
         },
         {
           "ticker": "PEG",
-          "value_gbp": 169.82661606126337,
-          "weight": 0.016014109134603084
-        },
-        {
-          "ticker": "SO",
-          "value_gbp": 168.74975625283926,
-          "weight": 0.01591256468359341
+          "value_gbp": 168.9206291334673,
+          "weight": 0.015993301409116138
         },
         {
           "ticker": "DTE",
-          "value_gbp": 168.54664871095022,
-          "weight": 0.015893412289125993
+          "value_gbp": 168.78037615702192,
+          "weight": 0.01598002234345481
+        },
+        {
+          "ticker": "AEE",
+          "value_gbp": 167.88709489400193,
+          "weight": 0.01589544702215816
         },
         {
           "ticker": "NI",
-          "value_gbp": 167.9851996222222,
-          "weight": 0.01584046942781873
+          "value_gbp": 167.41379664424068,
+          "weight": 0.015850635434587895
         },
         {
-          "ticker": "EVRG",
-          "value_gbp": 166.58315171859738,
-          "weight": 0.01570826077489185
-        },
-        {
-          "ticker": "CMS",
-          "value_gbp": 165.79577843406898,
-          "weight": 0.015634013981305855
+          "ticker": "SO",
+          "value_gbp": 167.1536348652848,
+          "weight": 0.015826003477157253
         },
         {
           "ticker": "CNP",
-          "value_gbp": 163.96655231964203,
-          "weight": 0.015461523783316328
+          "value_gbp": 165.04364819248772,
+          "weight": 0.015626231235007962
+        },
+        {
+          "ticker": "CMS",
+          "value_gbp": 164.88614828752353,
+          "weight": 0.015611319240748163
+        },
+        {
+          "ticker": "EVRG",
+          "value_gbp": 164.59875733468604,
+          "weight": 0.015584109241859566
         },
         {
           "ticker": "ATO",
-          "value_gbp": 163.9223186211683,
-          "weight": 0.015457352686398694
+          "value_gbp": 162.76353065609115,
+          "weight": 0.015410351107193678
         },
         {
           "ticker": "FE",
-          "value_gbp": 163.42687971002272,
-          "weight": 0.015410634374648595
-        },
-        {
-          "ticker": "PPL",
-          "value_gbp": 159.95413038421705,
-          "weight": 0.015083165171113919
+          "value_gbp": 162.22106463252655,
+          "weight": 0.015358990757285092
         },
         {
           "ticker": "PNW",
-          "value_gbp": 158.4681125842851,
-          "weight": 0.014943038424341267
+          "value_gbp": 158.41928757630944,
+          "weight": 0.014999040840793242
+        },
+        {
+          "ticker": "PPL",
+          "value_gbp": 157.46531301456406,
+          "weight": 0.014908719115253325
         },
         {
           "ticker": "AEP",
-          "value_gbp": 153.1563912346186,
-          "weight": 0.014442160014590259
+          "value_gbp": 154.73713630675462,
+          "weight": 0.014650417020304035
         }
       ],
       "provisional": true,
@@ -814,7 +818,7 @@
           "ticker": "AEE"
         }
       ],
-      "return_since_start": 0.06048119588684542,
+      "return_since_start": 0.05619612119098183,
       "rolling_ar": null,
       "rolling_beta": null,
       "rolling_ir": null,
@@ -823,9 +827,9 @@
       "start_date": "2026-10-13",
       "status": "active",
       "target_weeks": 26,
-      "value_gbp": 10604.811958868455,
-      "vs_minvol": 0.036082781148053966,
-      "vs_spy": 0.06538193408812454,
+      "value_gbp": 10561.961211909818,
+      "vs_minvol": 0.0344644717494107,
+      "vs_spy": 0.063687351666042,
       "weeks_tracked": 7
     }
   ],
