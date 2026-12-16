@@ -10,6 +10,7 @@ Read at the start of every cycle, updated at the end. The engine's own state is 
 - BUG (found 2026-12-08): the P-0001 SPY and USMV benchmark children are frozen in USD (SPY 12,952.64, USMV 13,334.01 since 2026-11-19, still on the 2026-12-15 marks). Only FX moves them, so vs_spy / vs_minvol and Gate 3 vs-benchmark checks are meaningless. Likely cause: `_advance_benchmark` uses complete_days(md, 0.0, ...) and never revisits the incomplete newest day. Owner notified 2026-12-08 and re-notified 2026-12-15. Engine repo unchanged since 2026-10-14.
 - The 2026-12-11 rebalance (filled 12-14) chose the same 25 names as 11-13 and traded nothing (all drift inside the 0.5% band). Expected; it keeps Gate 3 turnover below the backtest (1.18x vs 3.06x/yr).
 - Research snapshot f7e5807ddca935a2 (data to 2026-12-14). Next weekly refresh ~2026-12-22. No trials have run on it.
+- Second run 2026-12-16: no new publish since 4b5ac93; nothing changed.
 
 ## Open questions
 - Is there any testable idea outside price-only signals? Quality and value need PIT fundamentals, which are not available free.
@@ -26,7 +27,7 @@ Read at the start of every cycle, updated at the end. The engine's own state is 
 None (R-0001 to R-0009 all ran).
 
 ## Dashboard refresh
-2026-12-16: attempted after the push; the result is in the run's final message.
+2026-12-16 (two runs): attempted after each push; the result is in each run's final message.
 
 ## Tooling
 - In the routine container, `pip install -e quant-research` may not install numpy; run `pip install numpy` before validate_card if writing a card.
