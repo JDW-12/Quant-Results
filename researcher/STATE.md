@@ -10,7 +10,7 @@ Read at the start of every cycle, updated at the end. The engine's own state is 
 - BUG (found 2026-12-08): the P-0001 SPY and USMV benchmark children are frozen in USD (SPY 12,952.64, USMV 13,334.01 since 2026-11-19, still on the 2026-12-16 marks). Only FX moves them, so vs_spy / vs_minvol and Gate 3 vs-benchmark checks are meaningless. Likely cause: `_advance_benchmark` uses complete_days(md, 0.0, ...) and never revisits the incomplete newest day. Owner notified 2026-12-08 and re-notified 2026-12-15. Engine repo unchanged since 2026-10-14.
 - The 2026-12-11 rebalance (filled 12-14) chose the same 25 names as 11-13 and traded nothing (all drift inside the 0.5% band). Expected; it keeps Gate 3 turnover below the backtest (1.18x vs 3.06x/yr).
 - Research snapshot f7e5807ddca935a2 (data to 2026-12-14). Next weekly refresh ~2026-12-22. No trials have run on it.
-- 2026-12-17 publish 1505fde: P-0001 marked to 12-15, GBP 10,399.82, +4.00%, new GBP max DD -2.64%, USD -3.80% from peak (seventh down day). Benchmarks still frozen; engine repo still 2b42267.
+- 2026-12-17 publish 1505fde: P-0001 marked to 12-15, GBP 10,399.82, +4.00%, new GBP max DD -2.64%, USD -3.80% from peak (seventh down day). Benchmarks still frozen; engine repo still 2b42267. Second run 2026-12-17 (18:22 UTC): no change.
 
 ## Open questions
 - Is there any testable idea outside price-only signals? Quality and value need PIT fundamentals, which are not available free.
