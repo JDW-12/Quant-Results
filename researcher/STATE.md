@@ -12,6 +12,8 @@ Read at the start of every cycle, updated at the end. The engine's own state is 
 - Research snapshot f7e5807ddca935a2 (data to 2026-12-14). Next weekly refresh ~2026-12-22. No trials have run on it.
 - 2026-12-18 publish c52057b: P-0001 marked to 12-16, GBP 10,394.96, +3.95%, new GBP max DD -2.68%, USD -3.90% from peak (eighth down day, 0 trades). Benchmarks still frozen; engine repo still 2b42267. Published vs_minvol has turned negative (-0.55%): FX artefact of the frozen benchmark, not information.
 
+- Second run 2026-12-18 (18:23 UTC): no new publish, nothing changed.
+
 ## Open questions
 - Is there any testable idea outside price-only signals? Quality and value need PIT fundamentals, which are not available free.
 - After the benchmark fix, how does P-0001 actually compare with SPY and USMV?
