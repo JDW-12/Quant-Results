@@ -837,3 +837,9 @@ P-0001 got the expected 12-17 mark (one-publish lag held): GBP 10,522.49, +5.22%
 Benchmark bug NOT fixed: the 2026-12-18 benchmark marks repeat P-0001:spy 12,952.64 and P-0001:minvol 13,334.01 USD again (frozen since 2026-11-19). Engine repo origin/main still 2b42267 (2026-10-14). Published vs_spy +3.97% / vs_minvol +0.99% are a frozen benchmark translated at a moving GBPUSD and must not be quoted. Owner already re-notified 2026-12-15; no ping today.
 
 Queued: nothing. Deliberately NOT doing: no new card (no new economic logic testable on free price-only data), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no notification (nothing material changed).
+
+## 2026-12-19 — Scheduled run (second today): results unchanged, benchmark bug still open
+
+What I learned: nothing new since this morning's entry. origin/main is still at my 2aa1ff8, on top of nightly publish a6d45c3 (2026-12-19 01:15 UTC). errors.json is clean (0 job errors, no rejected cards, items or journal). 46 trials, 0 failed, 0 Gate 1 passes, 44 failed_gate1, holdout uses 0, lock on, research snapshot f7e5807ddca935a2 (data to 2026-12-14), no pending queue items (R-0001 to R-0009 all ran). P-0001 is unchanged: marked to 2026-12-17, GBP 10,522.49, +5.22% since start, GBP DD -1.49% (max -2.68%), USD -3.33% from peak, 8/13 weeks, kill ok. The engine repo (origin/main 2b42267) still has no commits after 2026-10-14, so the frozen SPY/USMV benchmark marks remain and vs_spy/vs_minvol stay unquotable. Next real data point: the 2026-12-20 publish (12-18 mark).
+
+Queued: nothing. Deliberately NOT doing: no new card (no new economic logic since this morning), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no notification (owner already re-notified 2026-12-15).
