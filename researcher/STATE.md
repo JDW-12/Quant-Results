@@ -11,7 +11,7 @@ Read at the start of every cycle, updated at the end. The engine's own state is 
 - The 2026-12-11 rebalance (filled 12-14) chose the same 25 names as 11-13 and traded nothing (all drift inside the 0.5% band). Expected; it keeps Gate 3 turnover below the backtest (1.18x vs 3.06x/yr).
 - Research snapshot f7e5807ddca935a2 (data to 2026-12-14). Next weekly refresh ~2026-12-22. No trials have run on it.
 - 2026-12-19 publish a6d45c3: P-0001 marked to 12-17, GBP 10,522.49, +5.22% (about half of the day's +1.2% GBP move is GBPUSD falling to 1.2760; USD equity +0.60%, -3.33% from peak). GBP DD -1.49%, max DD still -2.68%. 0 trades. Benchmarks still frozen (12-18 marks); engine repo still 2b42267.
-- 2026-12-20: NO nightly publish (nothing by 09:23 UTC; last is a6d45c3, 2026-12-19 01:15 UTC). Owner notified in the morning run. Previous skip (2026-11-20) recovered by itself the next night. All data below is as of the 12-19 publish.
+- 2026-12-20: NO nightly publish (nothing by 09:23 UTC; last is a6d45c3, 2026-12-19 01:15 UTC). Owner notified in the morning run; still missing at 18:23 UTC (second run, no re-ping). Previous skip (2026-11-20) recovered by itself the next night. All data below is as of the 12-19 publish.
 
 ## Open questions
 - Is there any testable idea outside price-only signals? Quality and value need PIT fundamentals, which are not available free.
@@ -28,7 +28,7 @@ Read at the start of every cycle, updated at the end. The engine's own state is 
 None (R-0001 to R-0009 all ran).
 
 ## Dashboard refresh
-2026-12-20 (09:22 UTC firing): attempted after the push; the result is in the run's final message.
+2026-12-20 (18:22 UTC firing): attempted after the push; the result is in the run's final message.
 
 ## Tooling
 - In the routine container, `pip install -e quant-research` may not install numpy; run `pip install numpy` before validate_card if writing a card.
