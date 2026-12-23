@@ -163,7 +163,7 @@
     "local_date": "2026-12-23",
     "steps": [
       {
-        "message": "memory ok: 8.06 GB headroom",
+        "message": "memory ok: 8.00 GB headroom",
         "name": "guard",
         "status": "ok"
       },
@@ -173,7 +173,7 @@
         "status": "ok"
       },
       {
-        "message": "live store refreshed: 512/512 tickers, last date 2026-12-22 | P-0001: +1 marks",
+        "message": "live store refreshed: 512/512 tickers, last date 2026-12-22 | P-0001: +0 marks",
         "name": "daily_refresh",
         "status": "ok"
       },
