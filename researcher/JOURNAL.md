@@ -909,3 +909,11 @@ Results: 46 trials, 0 failed, 0 Gate 1 passes, 44 failed_gate1, holdout uses 0, 
 P-0001: the 12-21 mark arrived with the first publish: GBP 10,528.49, +5.28% since start, USD equity 13,459.07 (+0.03% on the day), GBP DD -1.43% (max -2.68%), 9/13 weeks, 0 trades, kill ok. Live store 512/512 tickers to 2026-12-22. Benchmark bug still open: the 12-22 marks repeat 12,952.64 (SPY) and 13,334.01 (USMV) USD, so vs_spy/vs_minvol stay unquotable.
 
 Queued: nothing. Deliberately NOT doing: no new card (no new economic logic testable on free price-only data, and the research data cannot be refreshed right now), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits. Owner notified of the 404.
+
+## 2026-12-23 — Scheduled run (second today): results unchanged, membership 404 not yet retried
+
+What I learned: nothing new since this morning's entry. At 18:23 UTC origin/main is still my own 091327f, and the last nightly publish is 7078757 (02:14 UTC). errors.json still shows the same three research_refresh failures (HTTP 404 on the membership CSV); no nightly has run since, so whether the 404 persists is unknown until about 01:15 UTC on 2026-12-24. The snapshot stays f7e5807ddca935a2 (data to 2026-12-14). No rejected cards, items or journal lines. 46 trials, 0 failed, 0 Gate 1 passes, 44 failed_gate1, holdout uses 0, lock on, no pending queue items (R-0001 to R-0009 all ran). No trial since 2026-10-13, so nothing new to judge for overfitting. VPS code_version is still 2a3ad66-dirty against engine origin/main 2b42267.
+
+P-0001 is unchanged: marked to 2026-12-21, GBP 10,528.49, +5.28% since start, GBP DD -1.43% (max -2.68%), 9/13 weeks, kill ok. The SPY/USMV benchmark children are still frozen in USD, so vs_spy/vs_minvol stay unquotable.
+
+Queued: nothing. Deliberately NOT doing: no new card (no new economic logic since this morning), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no notification (owner was told about the 404 this morning).
