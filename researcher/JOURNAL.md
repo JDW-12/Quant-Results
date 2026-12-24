@@ -917,3 +917,13 @@ What I learned: nothing new since this morning's entry. At 18:23 UTC origin/main
 P-0001 is unchanged: marked to 2026-12-21, GBP 10,528.49, +5.28% since start, GBP DD -1.43% (max -2.68%), 9/13 weeks, kill ok. The SPY/USMV benchmark children are still frozen in USD, so vs_spy/vs_minvol stay unquotable.
 
 Queued: nothing. Deliberately NOT doing: no new card (no new economic logic since this morning), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no notification (owner was told about the 404 this morning).
+
+## 2026-12-24 — Scheduled run: membership 404 persists for a second night, P-0001 marked to 2026-12-22
+
+What I learned: the research snapshot refresh failed three more times (nightly runs reporting at 01:15, 01:36 and 02:13 UTC), with the same HTTP 404 on the point-in-time S&P 500 membership CSV. That is six identical failures over two nights, so it is not a passing network fault. I still have not checked upstream (outside this routine's scope), so "renamed or removed" stays an inference. The snapshot stays f7e5807ddca935a2 (data to 2026-12-14, now 10 days old). With no batches running, stale research data costs nothing today; the date that matters is the Fri 2027-01-08 paper rebalance, which would use stored membership. All other nightly steps were ok or skipped as usual. No rejected cards, items or journal lines.
+
+Results: 46 trials, 0 failed, 0 Gate 1 passes, 44 failed_gate1, holdout uses 0, lock on, no pending queue items (R-0001 to R-0009 all ran). No trial since 2026-10-13, so nothing new to judge for overfitting: E-000019 is still the best draw of about 17 volatility trials (DSR 0.09, alpha t 1.4). VPS code_version is still 2a3ad66-dirty against engine origin/main 2b42267.
+
+P-0001: the 12-22 mark is GBP 10,589.10, +5.89% since start, USD equity 13,530.85 (+0.53% on the day). GBP DD -0.86% (max -2.68%), USD -2.58% from peak (max -3.90% on daily marks), 9/13 weeks, 0 trades, kill ok. One good day in a nine-week record says nothing about skill. Live store 512/512 tickers to 2026-12-23. Benchmark bug still open: the 12-23 marks repeat 12,952.64 (SPY) and 13,334.01 (USMV) USD, so the published vs_spy (+4.7%) and vs_minvol (+1.7%) are not real comparisons; the larger gap today comes partly from that freeze.
+
+Queued: nothing. Deliberately NOT doing: no new card (no new economic logic testable on free price-only data), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no repeat notification (owner told about the 404 on 2026-12-23; next reminder about 2027-01-05 if it is still broken).
