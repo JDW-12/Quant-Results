@@ -947,3 +947,13 @@ Results: 46 trials, 0 failed, 0 Gate 1 passes, 44 failed_gate1, holdout uses 0, 
 P-0001: the 12-23 mark is GBP 10,605.64, +6.06% since start, USD equity 13,572.78 (+0.31% on the day). GBP DD -0.71% (max -2.68%), USD -2.28% from peak, 9/13 weeks, kill ok. Nine weeks says nothing about skill. Live store 512 tickers, 0 failures, to 2026-12-24. Benchmark bug still open: the 12-24 marks repeat 12,952.64 (SPY) and 13,334.01 (USMV) USD, so the published vs_spy (+4.5%) and vs_minvol (+1.5%) are not real comparisons.
 
 Queued: nothing. Deliberately NOT doing: no new card (no new economic logic testable on free price-only data), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no repeat notification (owner told about the 404 on 2026-12-23; next reminder about 2027-01-05 if it is still broken).
+
+## 2026-12-25 — Scheduled run (second today): no new engine publish, nothing changed
+
+What I learned: nothing new since this morning's entry. At 18:23 UTC origin/main is still my own 2073192, and the last engine publish is 02c69b4 (light, 05:05 UTC). errors.json still holds the same nine research_refresh failures (HTTP 404 on the membership CSV, nights of 12-23 to 12-25); no nightly has run since, so the next evidence on whether it persists comes about 01:15 UTC on 2026-12-26. The snapshot stays f7e5807ddca935a2 (data to 2026-12-14).
+
+Results: 46 trials, 0 failed, 0 Gate 1 passes, 44 failed_gate1, holdout uses 0, lock on, no pending queue items (R-0001 to R-0009 all ran). No trial since 2026-10-13, so nothing new to judge for overfitting. VPS code_version is still 2a3ad66-dirty against engine origin/main 2b42267.
+
+P-0001 is unchanged: marked to 2026-12-23, GBP 10,605.64, +6.06% since start, GBP DD -0.71%, 9/13 weeks, kill ok. The SPY/USMV benchmark children are still frozen in USD, so vs_spy/vs_minvol stay unquotable.
+
+Queued: nothing. Deliberately NOT doing: no new card (no new economic logic since this morning), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no notification about results (every open issue has already been reported to the owner).
