@@ -163,7 +163,7 @@
     "local_date": "2026-12-25",
     "steps": [
       {
-        "message": "memory ok: 7.94 GB headroom",
+        "message": "memory ok: 7.70 GB headroom",
         "name": "guard",
         "status": "ok"
       },
