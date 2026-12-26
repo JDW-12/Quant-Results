@@ -967,3 +967,13 @@ Results: 46 trials, 0 failed, 0 Gate 1 passes, 44 failed_gate1, holdout uses 0, 
 P-0001: the 12-24 mark is GBP 10,709.38, +7.09% since start, a new GBP high (max DD -2.68%). USD equity 13,654.69 (+0.60% on the day), still -1.69% from its USD peak. The GBP high is partly a currency effect: from the first fill-day close (2026-10-19) the portfolio is up 3.66% in USD, while GBPUSD fell from 1.3336 to 1.2750, which adds 4.59% in GBP. More than half of the sterling gain since then is therefore a weaker pound, not stock selection. 9/13 weeks, kill ok. Live store 512/512 tickers to 2026-12-24. Benchmark bug still open: the newest benchmark marks (12-24) hold 12,952.64 (SPY) and 13,334.01 (USMV) USD, so the published vs_spy (+5.5%) and vs_minvol (+2.5%) are not real comparisons.
 
 Queued: nothing. Deliberately NOT doing: no new card (no new economic logic testable on free price-only data), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no repeat notification (owner told about the 404 on 2026-12-23; next reminder about 2027-01-05 if it is still broken).
+
+## 2026-12-26 — Scheduled run (second today): no new engine publish, nothing changed
+
+What I learned: nothing new since this morning's entry. At 18:23 UTC origin/main is still my own 82ec6c1, and the last engine publish is 6d85f33 (light, 05:05 UTC). errors.json still holds the same twelve research_refresh failures (HTTP 404 on the membership CSV, nights of 12-23 to 12-26); no nightly has run since, so the next evidence on whether it persists comes about 01:15 UTC on 2026-12-27. The snapshot stays f7e5807ddca935a2 (data to 2026-12-14).
+
+Results: 46 trials, 0 failed, 0 Gate 1 passes, 44 failed_gate1, holdout uses 0, lock on, no pending queue items (R-0001 to R-0009 all ran). No trial since 2026-10-13, so nothing new to judge for overfitting. VPS code_version is still 2a3ad66-dirty against engine origin/main 2b42267.
+
+P-0001 is unchanged: marked to 2026-12-24, GBP 10,709.38, +7.09% since start, 9/13 weeks, kill ok. The SPY/USMV benchmark children are still frozen in USD, so vs_spy/vs_minvol stay unquotable.
+
+Queued: nothing. Deliberately NOT doing: no new card (no new economic logic since this morning), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no notification about results (every open issue has already been reported to the owner).
