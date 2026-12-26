@@ -2,6 +2,15 @@
   "job_errors": [
     {
       "job": "nightly",
+      "log": "/home/ubuntu/quant-research/logs/steps/20261226-013558-nightly-research_refresh.log",
+      "message": "download failed (rc 1); current snapshot unchanged",
+      "run_id": "20261226-013558",
+      "step": "research_refresh",
+      "tail": "\n    main()\n  File \"/home/ubuntu/quant-research/src/data/download.py\", line 286, in main\n    res = snapshot.build_snapshot(\n          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ubuntu/quant-research/src/data/snapshot.py\", line 229, in build_snapshot\n    builder(build)\n  File \"/home/ubuntu/quant-research/src/data/download.py\", line 287, in <lambda>\n    base, lambda d: build_store(d, args.tickers, args.limit, args.skip_factors, args.universe_mode),\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ubuntu/quant-research/src/data/download.py\", line 141, in build_store\n    intervals, membership_meta = refresh_membership(root, (cfg.get(\"membership\") or {}).get(\"source\"))\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ubuntu/quant-research/src/data/download.py\", line 64, in refresh_membership\n    text, meta = pit.fetch_membership(url)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ubuntu/quant-research/src/data/membership.py\", line 223, in fetch_membership\n    resp.raise_for_status()\n  File \"/home/ubuntu/quant-research/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/fja05680/sp500/master/S%26P%20500%20Historical%20Components%20%26%20Changes%20(Updated).csv\n",
+      "time": "2026-12-26T01:36:53+00:00"
+    },
+    {
+      "job": "nightly",
       "log": "/home/ubuntu/quant-research/logs/steps/20261226-011503-nightly-research_refresh.log",
       "message": "download failed (rc 1); current snapshot unchanged",
       "run_id": "20261226-011503",
@@ -91,13 +100,13 @@
       "time": "2026-12-23T01:16:10+00:00"
     }
   ],
-  "job_errors_total": 10,
+  "job_errors_total": 11,
   "lookback_days": 14.0,
   "queue_sync": {
     "rejected_cards": [],
     "rejected_items": [],
     "rejected_journal": [],
-    "source_commit": "bb8f0cf939d176d704e5e7de7668efcbc208fc5a"
+    "source_commit": "5cf396652bf3682e9445f3f62fd50862980499a9"
   },
   "researcher_files": [],
   "schema_version": 1
