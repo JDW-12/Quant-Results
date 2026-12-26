@@ -160,10 +160,10 @@
   ],
   "last_nightly_job": {
     "job": "nightly",
-    "local_date": "2026-12-25",
+    "local_date": "2026-12-26",
     "steps": [
       {
-        "message": "memory ok: 7.70 GB headroom",
+        "message": "memory ok: 7.82 GB headroom",
         "name": "guard",
         "status": "ok"
       },
@@ -173,7 +173,7 @@
         "status": "ok"
       },
       {
-        "message": "live store refreshed: 512/512 tickers, last date 2026-12-24 | P-0001: +0 marks",
+        "message": "live store refreshed: 512/512 tickers, last date 2026-12-24 | P-0001: +1 marks",
         "name": "daily_refresh",
         "status": "ok"
       },
