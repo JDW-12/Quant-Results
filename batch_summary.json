@@ -160,10 +160,10 @@
   ],
   "last_nightly_job": {
     "job": "nightly",
-    "local_date": "2026-12-27",
+    "local_date": "2026-12-28",
     "steps": [
       {
-        "message": "memory ok: 7.97 GB headroom",
+        "message": "memory ok: 8.32 GB headroom",
         "name": "guard",
         "status": "ok"
       },
