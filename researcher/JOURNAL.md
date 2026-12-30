@@ -1037,3 +1037,13 @@ Results: 46 trials, 0 failed, 0 Gate 1 passes, 44 failed_gate1, holdout uses 0, 
 P-0001 is unchanged: marked to 2026-12-24, GBP 10,709.38, +7.09% since start, 9/13 weeks, kill ok. The SPY/USMV benchmark children are still frozen in USD, so vs_spy/vs_minvol stay unquotable.
 
 Queued: nothing. Deliberately NOT doing: no new card (no new economic logic since this morning), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no notification about results (every open issue has already been reported to the owner).
+
+## 2026-12-30 — Scheduled run: membership 404 persists for an eighth night, P-0001 marked to 12-28
+
+What I learned: the research snapshot refresh failed three more times (nightly runs started 01:15, 01:36 and 02:13 UTC) with the same HTTP 404 on the point-in-time S&P 500 membership CSV: twenty-four identical failures over eight nights. The snapshot stays f7e5807ddca935a2 (data to 2026-12-14, 16 days old). It is the only failed nightly step. No batches are running, so the date that matters is still the Fri 2027-01-08 paper rebalance, which would use stored membership. No rejected cards, items or journal lines in the nightly sync.
+
+Results: 46 trials, 0 failed, 0 Gate 1 passes, 44 failed_gate1, holdout uses 0, lock on, no pending queue items (R-0001 to R-0009 all ran). No trial since 2026-10-13, so nothing new to judge for overfitting: E-000019 is still the best draw of about 17 volatility trials (family PBO 0.48, alpha t 1.4). VPS code_version is still 2a3ad66-dirty against engine origin/main 2b42267.
+
+P-0001: the 12-28 mark arrived as expected: GBP 10,695.79, +6.96% since start (-0.13% on the 12-24 mark, all of it a stronger pound). USD equity rose 0.15% to 13,675.56, -1.54% from its USD peak. Max GBP DD unchanged at -2.68%, 10/13 weeks, kill ok, 0 trades. Live store 512/512 tickers to 2026-12-29. The benchmark children got 12-29 marks and again repeat exactly in USD (SPY 12,952.64, USMV 13,334.01), so the freeze is not fixed. The published vs_spy (+5.59%) and vs_minvol (+2.61%) stay unquotable, and so does the Gate 3 check live_not_below_backtest (shown as a pass), which uses the same active returns.
+
+Queued: nothing. Deliberately NOT doing: no new card (no new economic logic testable on free price-only data), no low-vol variants, no momentum/trend/reversal revival, no holdout use, no gate or lock changes, no engine edits, no repeat notification (owner told about the 404 on 2026-12-23; next reminder about 2027-01-05 if it is still broken).
